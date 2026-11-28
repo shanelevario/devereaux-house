@@ -177,6 +177,9 @@ body.menu-open .panel{display:flex}
 .rows.events .side{grid-column:3;font-variant-numeric:tabular-nums}
 .rows.events .desc{grid-column:2 / -1}
 .soon{margin:0;font-size:clamp(1.55rem,2.6vw,2.1rem);line-height:1.1}
+.soon-note{margin:1.1rem 0 0;max-width:32em}
+.soon-note p{margin:0}
+.soon-note a{text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
 @media (max-width:760px){
   .rows.events li{grid-template-columns:1fr auto}
   .rows.events .when{grid-column:1 / -1;grid-row:auto;font-size:.92em}
@@ -249,6 +252,7 @@ body.menu-open .panel{display:flex}
   <h1 class="page-title">Events</h1>
 
   <p class="soon">Coming soon.</p>
+  <div class="soon-note"><p>Check out our <a href="https://www.instagram.com/devereaux.house/" target="_blank" rel="noopener">Instagram</a> for updates on what we're doing each week.</p></div>
 </main>
 
 <script>
